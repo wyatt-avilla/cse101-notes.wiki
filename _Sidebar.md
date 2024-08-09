@@ -1,2 +1,3 @@
-# My Menu
-  * [Home](./N Queens)
+# Contents
+  * Homeworks
+    * [N Queens](./N-Queens)
