@@ -101,11 +101,11 @@ void write_to_file(string input_file_name) {
 
     int nums[] = {2, 4, 8, 16, 32, 64};
 
-    ofs << "[ ";
+    ofs << "( ";
     for (int num : nums) {
         ofs << num << " ";
     }
-    ofs << "]" << endl;
+    ofs << ")" << endl;
 }
 ```
 
@@ -113,5 +113,5 @@ This code will create a new file (if necessary) and it'll look like this:
 
 ```txt
 first line in the file
-[ 2 4 8 16 32 64 ]
+( 2 4 8 16 32 64 )
 ```
