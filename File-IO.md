@@ -1,5 +1,3 @@
-# Reading From Input Files
-
 The following code snippets assume you have this at the top of your file.
 
 ```cpp
@@ -15,6 +13,8 @@ using namespace std;
 Although the subsequent examples use `int`, if you had a file with with whitespace
 separated words, then you could parse them in the exact same way just by changing
 `int` to `string`.
+
+# Reading From Input Files
 
 ## Fixed Number of Inputs Per Line
 
