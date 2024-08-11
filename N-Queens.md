@@ -1,3 +1,1 @@
-# N Queens
-
-## Encoding Occupancy Information Efficiently
+# Encoding Occupancy Information Efficiently
