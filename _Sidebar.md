@@ -1,7 +1,6 @@
 # Contents
-
-- [Home](./home)
-- Homeworks
-  - [N Queens](./n-queens)
-- Boilerplate
-  - [File IO](./file-io)
+  * [Home](./Home)
+  * Homeworks
+    * [N Queens](./N-Queens)
+  * Boilerplate
+     * [File IO](./File-IO)
