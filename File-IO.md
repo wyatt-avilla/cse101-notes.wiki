@@ -7,7 +7,8 @@ The following code snippets assume you have this at the top of your file.
 #include <stdexcept>
 #include <string>
 
-using namespace std;
+using namespace std; // this is bad practice, but it makes
+                     // the following snippets less verbose
 ```
 
 Although the subsequent examples use `int`, if you had a file with with whitespace
@@ -115,3 +116,9 @@ This code will create a new file (if necessary) and it'll look like this:
 first line in the file
 ( 2 4 8 16 32 64 )
 ```
+
+# Further Reading
+
+- [streams - G4G](https://www.geeksforgeeks.org/basic-input-output-c/)
+- [`ifstream` - cpp reference](https://cplusplus.com/reference/fstream/ifstream/)
+- [`istringstream` - cpp reference](https://cplusplus.com/reference/sstream/istringstream/)
