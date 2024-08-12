@@ -47,6 +47,8 @@ void print_lines(string input_file_name) {
 
         cout << "parsed " << first_num << " and " << second_num << endl;
     }
+
+    ifs.close()
 }
 ```
 
@@ -82,6 +84,8 @@ void print_dynamic_lines(string input_file_name) {
         }
         cout << "]" << endl;
     }
+
+    ifs.close()
 }
 ```
 
@@ -107,6 +111,8 @@ void write_to_file(string input_file_name) {
         ofs << num << " ";
     }
     ofs << ")" << endl;
+
+    ofs.close()
 }
 ```
 
