@@ -1,15 +1,13 @@
 # Formulas
 
-In the following formulas, let $n$ be a node.
-
 ## Height
 
-$$
-    h(n) =
-    \begin{cases}
-        -1 & \text{if } n is null, \\
-        \text{max}(n_{\text{left}}, n_{\text{right}}) + 1 &
-    \end{cases}
-$$
+```
+fn height(Node* n):
+    if node is null:
+        return -1
+    else:
+        return max(node.left.height, node.right.height) + 1
+```
 
 ## Balance Factor
