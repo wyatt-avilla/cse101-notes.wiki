@@ -2,12 +2,16 @@
 
 ## Height
 
-```
-fn height(Node* n):
-    if node is null:
+Treat this as a recursive definition as opposed to an actual function to use.
+As it stands, height is calculated recursively, ideally, you should store
+subtree height in each node.
+
+```python
+def height(n: Node) -> int:
+    if Node is None:
         return -1
     else:
-        return max(node.left.height, node.right.height) + 1
+        return max(height(n.left), height(n.right)) + 1
 ```
 
 ## Balance Factor
