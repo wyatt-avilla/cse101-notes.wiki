@@ -15,3 +15,8 @@ def height(n: Node) -> int:
 ```
 
 ## Balance Factor
+
+```python
+def balance_factor(n: Node) -> int:
+    return n.right.height - n.left.height
+```
