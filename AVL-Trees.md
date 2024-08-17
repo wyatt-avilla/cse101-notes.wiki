@@ -3,7 +3,7 @@
 ## Height
 
 Treat this as a recursive definition as opposed to an actual function to use.
-As it stands, height is calculated recursively, ideally, you should store
+As it stands, height is calculated recursively. Ideally, you should store
 subtree height in each node.
 
 ```python
