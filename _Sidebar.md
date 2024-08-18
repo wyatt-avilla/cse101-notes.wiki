@@ -6,4 +6,4 @@
   - [AVL Trees](./AVL-Trees)
 - Boilerplate
   - [File IO](./File-IO)
-- [Quiz Practice Problems](./Quiz-Practice-Problems.md)
+- [Quiz Practice Problems](./Quiz-Practice-Problems)
