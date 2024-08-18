@@ -16,8 +16,8 @@ help you ensure that your solution is correct.
 
 ### Lowest Common Ancestor (LCA)
 
-> _"The lowest common ancestor of nodes $n_1$ and $n_2$ is the lowest node in the
-> tree that has both $n_1$ and $n_2$ as descendants."_
+> _"The lowest common ancestor of nodes `a` and `b` is the lowest node in the
+> tree that has both `a` and `b` as descendants."_
 
 - [Lowest Common Ancestor (LeetCode)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 
