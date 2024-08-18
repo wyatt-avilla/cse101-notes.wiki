@@ -8,20 +8,20 @@ in problems that may seem similar to ones on the exam.
 That being said, these problems can be very useful, as they have test cases to
 help you ensure that your solution is correct.
 
-## Quiz 1
+# Quiz 1
 
-## Quiz 2
+# Quiz 2
 
-## Quiz 3
+# Quiz 3
 
-### Lowest Common Ancestor (LCA)
+## Lowest Common Ancestor (LCA)
 
 > _"The lowest common ancestor of nodes `a` and `b` is the lowest node in the
 > tree that has both `a` and `b` as descendants."_
 
 - [Lowest Common Ancestor (LeetCode)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 
-### Width
+## Width
 
 > _"Maximum width is defined as the maximum number of nodes at any level."_
 

@@ -52,7 +52,7 @@ clean:
 rebuild: clean all
 ```
 
-## `Makefile:n: *** missing separator. Stop.`
+# `Makefile:n: *** missing separator. Stop.`
 
 This usually happens when you try to indent your makefile with tabs instead of spaces.
 
