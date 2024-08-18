@@ -12,7 +12,7 @@ This makefile assumes you have a project structure that looks like:
 │   └── utils.h
 ```
 
-It'll provide you with the commands `make` and `make clean`
+It'll provide you with the commands `make`, `make clean`, and `make rebuild`
 
 ```make
 # Compiler
