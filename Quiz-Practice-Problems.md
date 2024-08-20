@@ -19,7 +19,7 @@ help you ensure that your solution is correct.
 > _"The lowest common ancestor of nodes `A` and `B` is the lowest node in the
 > tree that has both `A` and `B` as descendants."_
 
-- [Lowest Common Ancestor (LeetCode)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
+- [Lowest Common Ancestor (LeetCode)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/description/)
 
 ## Width
 
