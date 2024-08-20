@@ -7,29 +7,42 @@ When completing this assignment, it is important to know the difference between 
 
 For more information, consult the relevant [Wikipedia](https://en.wikipedia.org/wiki/AVL_tree) or [GeeksforGeeks](https://www.geeksforgeeks.org/introduction-to-avl-tree/) page on AVL Trees. For more general information on Binary Search Trees, Chapters 12 and 13 of __Introduction To Algorithms__ by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein are excellent resources.
 
-# Formulas
+If you're struggling to visualise how an AVL Tree should work with smaller data sets, try out [VisuAlgo](https://visualgo.net/en/bst). Keep in mind, this visualisation only works with integers, not strings. This distinction is important and will be covered in...
 
-## Height
-As stated before, it's important to 
+## Common Errors
+
+* Miss-understanding string comparison
+  * It should be noted that for the strings `b`, `ba` and `c`, `c > ba > b`
+  * This can be confusing when debugging an AVL tree, if you have tree such that `"2"` is the root and `"1"` is its left child, when inserting `"10"`, it will become the right child of `"1"`
+* (CRITICAL ERROR) Calculating height wrong
+  * Calculating balance in an AVL tree MUST be accurate in order to know when to rotate properly, consider the following:
+  * 0-Indexing Height: While this is convention, when 0-indexing, you may end up in a situation where, even though a node has children, its height is mistakenly calculated as 0. This is mostly an issue when attempting to store height instead of calculating it when needed.
+
+# Height
+When balancing an AVL tree, you will need to keep track of the height of a node to determine Balance Factor. We'll discuss why this is so important shortly.
+
 
 ```python
 def height(n: Node) -> int:
-    left_height:  int = n.left.height  if n.left  is not None else -1
-    right_height: int = n.right.height if n.right is not None else -1
+    left_height:  int = height(n.left)  + 1 if n.left  is not None else 0
+    right_height: int = height(n.right) + 1 if n.right is not None else 0
 
-    return max(left_height, right_height) + 1
+    return max(left_height, right_height)
 ```
 
-## Balance Factor
+# Balance Factor
 
-
+For an AVL tree, calculating balance is how you determine when you need to rotate your 
 ```python
 def balance_factor(n: Node) -> int:
-    left_height:  int = n.left.height  if n.left  is not None else -1
-    right_height: int = n.right.height if n.right is not None else -1
+    left_height:  int = n.left.height  + 1 if n.left  is not None else 0
+    right_height: int = n.right.height + 1 if n.right is not None else 0
 
     return right_height - left_height
 ```
+
+# Rotates
+todo
 
 
 # Useful Techniques
@@ -94,3 +107,22 @@ Level-Order Traversal, better known as ___Breadth First Search___ is a traversal
 When implementation any of the traversal methods, from the onset it may seem exhausting with how many times you'll have to write these functions to adapt them to any particular use case you may have. And it is... with Object-Oriented Design. These traversal methods are prime real-estate for ___Function callbacks___. If you've ever programmed in JavaScript, you're likely familiar with them. For those of us who are lucky enough to not have been bestowed that honor, to put it simply, callbacks are functions as arguments. Using a callback, you can write generic traversal code, and then inject tailored code to be executed. It should be noted that callbacks, while extremely useful, are very dangerous. Callback Hell, Overhead, Debugging Complexity, Inversion of Control, Asynchronous Complexity and a loss of context can make working with them risky business.
 
 Many Object-Oriented languages have Functional Programming libraries that let us laymen, simpletons, plebians, peons, louts or whatever classist insult you wish to use, harness this power. Since C++11, C++ has the [__Functional Library__](https://en.cppreference.com/w/cpp/header/functional), which can be imported with `#include <functional>`.
+
+## Subtree Size
+
+If you want to cut down on operations during your range functions, you can take advantage of the inherent properties of a BST to skip a lot of work. The big idea here is to cache how many nodes are in a given subtree, this size should include the root node itself. Ok, so how is this helpful? Let's say you're taking a range between `10` and `30`, when moving from the `25` node, you come across the node `15`. Because we know that for any given node, everything to the left of the node is smaller, and everything to right is larger than 15, but less than 25. So, we can safely add the size of the right subtree to our total and move on, no additional probing required.
+
+```cpp
+void node::updateSubtreeSize() {
+  int lSubsize = (this.left)  ? this.left->subtreeSize  : 0;
+  int rSubsize = (this.right) ? this.right->subtreeSize : 0;
+  int nSize = lSubsize + rSubsize + 1
+  if (nSize != subtreeSize) {
+    subtreeSize = nSize;
+    if (this.parent != nullptr) {
+      this.parent->updateSubtreeSize();
+  }
+}
+```
+
+So what's up with this psuedo, isn't the repeated function call expensive? Yes, ish. It all depends on when we update SubtreeSize. Remember, this is an O(h) function, where h is the height of the tree from that node. Ideally we don't need to call this function very often if we're lazy about updating SubtreeSize. And even then, there's a potential that even when `updateSubtreeSize` gets called, it doesn't have to cascade up because there's no actual change in subtree size. While this does make insertion slightly slower on larger trees, it does greatly speed up our range searches, which is ultimately what we care about, and much slower by nature.
