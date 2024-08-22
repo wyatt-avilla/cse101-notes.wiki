@@ -1,3 +1,5 @@
+# Examples
+
 The following code snippets assume you have this at the top of your file.
 
 ```cpp
@@ -11,13 +13,13 @@ using namespace std; // this is bad practice, but it makes
                      // the following snippets less verbose
 ```
 
-Although the subsequent examples use `int`, if you had a file with with whitespace
-separated words, then you could parse them in the exact same way just by changing
-`int` to `string`.
+Although the subsequent examples use `int`, if you had a file with with
+whitespace separated words, then you could parse them in the exact same way just
+by changing `int` to `string`.
 
-# Reading From Input Files
+## Reading From Input Files
 
-## Fixed Number of Inputs Per Line
+### Fixed Number of Inputs Per Line
 
 Assuming you have an input file with the form:
 
@@ -52,7 +54,7 @@ void print_lines(string input_file_name) {
 }
 ```
 
-## Variable Number of Input Per Line
+### Variable Number of Input Per Line
 
 Assuming you have an input file with the form:
 
@@ -62,8 +64,8 @@ Assuming you have an input file with the form:
 7
 ```
 
-You can parse it in almost exactly the same way as the previous example, except using a `while`
-loop to handle the variable amount of numbers per line.
+You can parse it in almost exactly the same way as the previous example, except
+using a `while` loop to handle the variable amount of numbers per line.
 
 ```cpp
 void print_dynamic_lines(string input_file_name) {
@@ -89,10 +91,10 @@ void print_dynamic_lines(string input_file_name) {
 }
 ```
 
-# Writing to Output Files
+## Writing to Output Files
 
-Again, streams make this really easy. The code looks very similar to
-the previous examples, except the direction of the arrows is flipped.
+Again, streams make this really easy. The code looks very similar to the
+previous examples, except the direction of the arrows is flipped.
 
 ```cpp
 void write_to_file(string input_file_name) {
