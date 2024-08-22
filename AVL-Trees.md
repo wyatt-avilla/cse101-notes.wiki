@@ -34,7 +34,7 @@ important and will be covered in...
   - It should be noted that for the strings `b`, `ba` and `c`, `c > ba > b`
   - This can be confusing when debugging an AVL tree, if you have tree such that
     `"2"` is the root and `"1"` is its left child, when inserting `"10"`, it
-    will become the right child of `"1"`
+    will become the right child of `"1"`. (And with a left-right rotation, become the new root) 
 - (CRITICAL ERROR) Calculating height wrong
   - Calculating balance in an AVL tree MUST be accurate in order to know when to
     rotate properly, consider the following:
