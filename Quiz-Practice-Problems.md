@@ -26,6 +26,7 @@ help you ensure that your solution is correct.
 > _"Maximum width is defined as the maximum number of nodes at any level."_
 
 - [Maximum Width of Tree (G4G)](https://www.geeksforgeeks.org/problems/maximum-width-of-tree/1)
+Make sure you're compiling with C++ and not C!
 
 ## Extract Max
 
