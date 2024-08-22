@@ -9,8 +9,48 @@ That being said, these problems can be very useful, as they have test cases to
 help you ensure that your solution is correct.
 
 # Quiz 1
+Besides the ones listed below, here are some additional problems to try!
+
+- [Linked List Recursive Problems (LeetCode)](https://leetcode.com/problem-list/mpitd0vm/)
+
+## Fancier Deletes
+Be comfortable with writing delete functions with more parameters. So, for input `i`, be able to delete the `k`th occurrence, the last occurrence and all but the first occurrence (duplicates).
+
+- [Remove Duplicates (LeetCode)](https://leetcode.com/problems/remove-duplicates-from-sorted-list/)
+- [Delete Kth Occurrence (LeetCode)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
+
+## Palindrome
+Is a given Linked List a palindrome? There's a neat recursive trick to this one that takes advantage of C's syntax. Give it a try below.
+
+- [Palindrome (LeetCode)](https://leetcode.com/problems/palindrome-linked-list/description/)
+
+## Rotating
+
+> Think of a linked list as “circular”, where the last element wraps around to the head. (Not literally)
+
+> Rotation by x means that all elements “move” their position by x, with the end “wrapping around” to the head.
+
+> Can you write the reverse of this?
+
+This one is trickier than it sounds, especially if you try to make a function that supports a negative x.
+
+- [Rotate List (LeetCode)](https://leetcode.com/problems/rotate-list/)
+
+## Reversing
+Simply write a function that can reverse a linked list.
+
+- [Reverse List (LeetCode)](https://leetcode.com/submissions/detail/1348339025/)
 
 # Quiz 2
+Quiz 2 is centred on stacks. For additional problems besides the ones mentioned here, check out this [LeetCode](https://leetcode.com/problem-list/mpitd0vm/) problem set.
+
+## Anagrams
+
+## Bubbling
+
+## Powerset
+
+## Stretch
 
 # Quiz 3
 
