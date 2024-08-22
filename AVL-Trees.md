@@ -115,9 +115,9 @@ Right-Left cases of rotation are a little harder, but as long as you understand
 they're simply just back-to-back rotations on adjacent nodes, it's not too bad.
 
 <!-- markdownlint-disable MD013 MD033 -->
-<div href="https://youtube.com/clip/UgkxHVgT88kgGC2U1biKuBdXNhRQKhvw8o20?si=NQrhy-xLleHJZr49" rel="noreferrer" title="Right Rotation Visual Explanation" style="text-align: center;">
+<a href="https://youtube.com/clip/UgkxHVgT88kgGC2U1biKuBdXNhRQKhvw8o20?si=NQrhy-xLleHJZr49" rel="noreferrer" title="Right Rotation Visual Explanation" style="text-align: center;">
     <img src="https://img.youtube.com/vi/dCF_d-zc_bQ/0.jpg" alt="Right Rotation Visual Explanation">
-</div>
+</a>
 <!-- markdownlint-enable MD013 MD033 -->
 
 # Useful Techniques
