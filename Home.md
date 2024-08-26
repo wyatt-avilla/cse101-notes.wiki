@@ -8,8 +8,9 @@
 For students taking Professor Seshadhri or Professor Montazeri's CSE101
 [@UCSC](https://github.com/ucsc)
 
-This wiki is not comprehensive. We do not provide homework or test question
-solutions! Think of this more like an tutoring session, hoping to nudge you in
+This wiki is not comprehensive and may become outdated!
+We do not provide homework or test question solutions!
+Think of this more like an tutoring session, hoping to nudge you in
 the right direction, or directing you to additional reading if all else fails.
 But the wiki can never replace an actual tutoring session. Please look into your
 sections tutors, we're always willing to help.
