@@ -64,7 +64,7 @@ spaces.
 Unfortunately, Codio replaces tabs with spaces by default (ugh). To fix this,
 click the `View` button at the top of the Codio project page and disable soft
 tabs. Even still, Soft Tabs will sometimes display as though they are disabled,
-but will still be typing tabs. Double click the option to disable it for good.
+but will still be typing spaces. Double click the option to disable it for good.
 
 <!-- markdownlint-disable-next-line MD010 -->
 
